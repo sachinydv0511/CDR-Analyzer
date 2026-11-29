@@ -86,15 +86,6 @@ The application will start concurrently:
 
 ---
 
-## 🔐 Default Access Credentials
-
-| Portal | Email | Password | Role |
-| :--- | :--- | :--- | :--- |
-| **Admin Command Center** | `admin@police.gov.in` | `admin123` | Superintendent / Admin |
-| **Investigating Officer** | `officer@police.gov.in` | `officer123` | Inspector / IO |
-
----
-
 ## 📁 Supported CDR Formats
 
 The built-in intelligence parser supports Excel (`.xlsx`, `.xls`) and CSV files from all Indian Telecom Service Providers:
