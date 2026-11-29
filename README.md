@@ -1,10 +1,10 @@
-# 🛡️ CDRMaster - Law Enforcement Call Detail Record (CDR) Analyser & Crime Intelligence Platform
+# 🛡️ CDR Analyzer - Law Enforcement Call Detail Record (CDR) Intelligence Platform
 
 [![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite%20%2B%20TailwindCSS-blue.svg)](https://vitejs.dev/)
 [![Node.js](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-green.svg)](https://nodejs.org/)
-[![Database](https://img.shields.io/badge/Database-SQLite%203%20(WAL%20Mode)-orange.svg)](https://sqlite.org/)
+[![Database](https://img.shields.io/badge/Database-PostgreSQL%20%2F%20SQLite3-orange.svg)](https://neon.tech/)
 [![Capacity](https://img.shields.io/badge/Capacity-200%2C000%2B%20Records%20(High--Speed)-purple.svg)]()
-[![License](https://img.shields.io/badge/Police%20Tech-Law%20Enforcement%20Grade-red.svg)]()
+[![Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)]()
 
 A high-performance, military-grade **Call Detail Record (CDR) Analysis & Crime Suspect Geospatial Intelligence Platform** built for Police Special Cells, Cyber Crime Units, and Intelligence Agencies.
 
@@ -108,6 +108,8 @@ Auto-detects columns:
 
 ---
 
-## 🛡️ License
+## 🛡️ License & Ownership
 
-Law Enforcement & Intelligence Investigation Tool. Developed for authorized security and forensic analysis operations.
+Copyright © 2026 sachinydv0511. All rights reserved.
+
+Proprietary Law Enforcement & Crime Intelligence Platform. Built for authorized security, cyber cell, and forensic analysis operations. Unauthorized copying, distribution, or commercial use without permission is strictly prohibited.
